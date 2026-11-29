@@ -227,7 +227,7 @@ Ready-to-paste profile text is in `../linkedin-sme-links.md`.
 - Partnership Act 1961 s.35 (not re-read by me; taken from the research report with its quote); Companies Act 2016 s.109; SSM comparison of business entities (unlimited liability); IFSA 2013 Schedule 10 (RM100,000); AIA (company medical benefits end with employment).
 - Not used on the page but verified: DOSM "MSMEs Performance 2025" (released 30 July 2026): MSMEs were 48.7% of total employment in 2025, 8.09 million people.
 
-**Before promoting the SME page:** AIA approval for this page too; a tax agent or AIA to confirm the two tax points; Sabah and Sarawak not covered (their own Labour Ordinances).
+**Cleared to promote (Sagan, 29 Nov 2026):** AIA approval and the two tax points confirmed. Still true: Sabah and Sarawak are not covered (their own Labour Ordinances).
 
 ## Check before promoting
 
