@@ -195,7 +195,7 @@ Only share the sheet with people who should see leads. The Web app link is visib
 
 ## The SME page (`sme/index.html`, for LinkedIn)
 
-**Not live yet.** The SME page is kept on the local branch `sme-page` and left out of `main`, so publishing the checklist doesn't publish it. To publish it later, bring `sme/` into `main` as a new commit (don't push the `sme-page` branch itself: its history has private notes).
+**Live at https://check.saganproductions.com/sme/ since 25 Nov 2026** (published from `main`; the old `sme-page` branch is kept local only, because its history has private notes).
 
 Built 25 Nov 2026 from the Instagram page, then translated and given its own content. Live since 25 Nov 2026. LinkedIn links (`?from=` or `?dari=` both work):
 
