@@ -131,7 +131,7 @@ Both are on, under **Meta Business Suite → Inbox → Automations**, for Instag
 | Comment to message – Checklist Ganti Gaji (WAIVER) | A comment containing WAIVER / waiver / Waiver (own automation because SEMAK is full) | `https://check.saganproductions.com/?dari=dm-waiver` |
 | Custom keywords – DM SEMAK (Stories) | A DM or Story reply containing SEMAK / semak / Semak | `https://check.saganproductions.com/?dari=story` |
 
-**TikTok** has no comment-to-DM. Use "DM saya SEMAK" instead. Keyword replies are set in the TikTok phone app only (Profile → ☰ → Business suite → Message center → Keyword reply). Each one is checked by TikTok (1–5 business days) and fires on an exact match. Keywords: SEMAK, CHECK, GAJI, WAIVER, INCOME PROTECTION, each also in lowercase and with a first capital. Link: `https://check.saganproductions.com/?dari=tiktok-dm`.
+**TikTok** has no comment-to-DM. Use "DM saya SEMAK" instead. Keyword replies are set in the TikTok phone app only (Profile → ☰ → Business suite → Message center → Keyword reply). Each one is checked by TikTok (1–5 business days) and fires on an exact match. Keywords: SEMAK, CHECK, GAJI, WAIVER, INCOME PROTECTION, each also in lowercase and with a first capital. The reply sends people to Instagram (@sagan.aia.takaful) to DM SEMAK, because links in TikTok comments and DMs may not be tappable. The Instagram DM keyword reply then sends the link (tagged `?dari=story`). The TikTok bio link also points to Instagram.
 
 The comment version also replies publicly: "Dah hantar DM! Tak nampak? Tengok dalam Message Requests."
 Instagram allows one private reply per comment, within 7 days. The DM keyword reply only fires when the chat
